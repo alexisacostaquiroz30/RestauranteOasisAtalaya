@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --oasis-paper: #FAF6F0;
+  --oasis-parchment: #F2ECE3;
+  --oasis-border: #E5DDD1;
+  --oasis-forest: #0B2B1C;
+  --oasis-ember: #C8460B;
+  --oasis-flame: #E85D1A;
+  --oasis-gold: #F2B441;
+  --oasis-teal: #137A73;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: var(--oasis-paper);
+    color: var(--oasis-forest);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+

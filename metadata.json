@@ -1,0 +1,6 @@
+{
+  "name": "Restaurante Oasis Atalaya",
+  "description": "Restaurante bar en plena naturaleza. Cenar al fresquito con cocina casera, hamburguesa de retinto, almejas al ajillo, serranito, tapas fuera de carta y aparcamiento gratuito en la puerta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
